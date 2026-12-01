@@ -1,0 +1,37 @@
+DIAGNÓSTICO DEL ENTORNO DE LA TAREA DIARIA — 2026-12-01
+Canal: Archivos Prohibidos Top
+
+1. Variables de entorno (ELEVEN/YOUTUBE/FAL/GOOGLE/OPENAI/GEMINI/PIPELINE):
+   [] — ninguna definida
+
+2. Conectividad (código HTTP; 000 o 403 = bloqueado):
+   images-assets.nasa.gov (thumb PIA03606) ..... 000  BLOQUEADO
+   upload.wikimedia.org (Example.jpg) .......... 000  BLOQUEADO
+   commons.wikimedia.org ....................... 000  BLOQUEADO
+   photolib.noaa.gov ........................... 000  BLOQUEADO
+   www.usgs.gov ................................ 000  BLOQUEADO
+   wwwn.cdc.gov/phil ........................... 000  BLOQUEADO
+   www.esa.int ................................. 000  BLOQUEADO
+   assets.science.nasa.gov ..................... 000  BLOQUEADO
+   api.elevenlabs.io/v1/models ................. 404  alcanzable
+   oauth2.googleapis.com/token ................. 000  BLOQUEADO
+   www.googleapis.com/youtube/v3/channels ...... 000  BLOQUEADO
+   registry.npmjs.org/remotion ................. 200  alcanzable
+   raw.githubusercontent.com ................... 301  alcanzable
+
+3. Herramientas:
+   ffmpeg ........ /usr/local/bin/ffmpeg
+   google-chrome . /usr/bin/google-chrome (script de 95 bytes, -rwxr-xr-x root)
+   node .......... /opt/node22/bin/node
+   npm ........... /opt/node22/bin/npm
+   python3 ....... /usr/local/bin/python3
+   fuentes (fc-list) 190
+   numpy 2.5.3
+
+4. Herramientas conectadas:
+   vidIQ: disponible (0 créditos). «Archivos Prohibidos Top» (@archivosprohibidostop):
+          41 videos, 54 suscriptores, 61.929 vistas.
+   Higgsfield: disponible (balance consultado; no se generó nada).
+
+5. Repositorio: add_repo no disponible en esta sesión, pero el repo ya estaba
+   en el alcance de GitHub; clonado y guardado por git.
